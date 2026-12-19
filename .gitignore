@@ -1,0 +1,5 @@
+# Generated MCP descriptor caches
+mcps/
+.coordination/
+.DS_Store
+Thumbs.db
