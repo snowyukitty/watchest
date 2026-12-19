@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy policy
+    url: https://snowyukitty.github.io/watchest/privacy.html
+    about: What Watchest stores, what it sends to Twitch, and how to delete it.

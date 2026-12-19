@@ -1,0 +1,12 @@
+name: Idea or question
+description: Suggest an improvement or ask how something works.
+body:
+  - type: markdown
+    attributes:
+      value: You may write in English, 繁體中文 or 日本語. Please keep private information out of public issues.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true

@@ -1,0 +1,31 @@
+name: Something is not working
+description: Report a problem with Watchest.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. Please **do not** post your Twitch password, sign-in tokens, or other private information.
+        You may write in English, 繁體中文 or 日本語.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      description: Steps, the channel state (live, offline) and what the popup showed. A screenshot helps.
+  - type: input
+    id: version
+    attributes:
+      label: Watchest version
+      description: Shown on chrome://extensions.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 131 on Windows 11

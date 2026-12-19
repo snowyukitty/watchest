@@ -1,0 +1,75 @@
+/* Watchest public site. Same tokens as the extension popup; no web fonts, no external requests. */
+:root {
+  color-scheme: dark;
+  --bg: #14110f;
+  --panel: #1e1a17;
+  --line: #352e28;
+  --ink: #f6efe7;
+  --dim: #b5a99c;
+  --ember: #ff8a3d;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg); }
+
+body {
+  margin: 0 auto;
+  max-width: 52rem;
+  padding: 0 1.25rem;
+  color: var(--ink);
+  font: 1rem/1.65 "Segoe UI", system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI",
+    "Microsoft JhengHei UI", "PingFang TC", sans-serif;
+  overflow-wrap: anywhere;
+}
+
+:lang(ja), :lang(zh-Hant-TW) { line-break: strict; }
+/* Locale-specific CJK faces first, so Traditional Chinese punctuation is not drawn with Japanese glyphs. */
+:lang(zh-Hant-TW) { font-family: "Segoe UI", "Microsoft JhengHei UI", "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif; }
+:lang(ja) { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", "Hiragino Sans", "Noto Sans JP", sans-serif; }
+h1, h2, .lead { text-wrap: balance; }
+
+a { color: var(--ember); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; border-radius: 4px; }
+
+header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem;
+  padding: 1.25rem 0; border-bottom: 1px solid var(--line);
+}
+.brand { display: inline-flex; align-items: center; gap: .5rem; color: var(--ink); font-weight: 650; text-decoration: none; font-size: 1.15rem; }
+nav { display: flex; gap: 1.25rem; }
+nav a { color: var(--dim); text-decoration: none; }
+nav a[aria-current=page] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--ember); text-underline-offset: .35em; }
+
+main { padding: 2.5rem 0 3rem; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); line-height: 1.2; margin: 0 0 1rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+p { margin: .5rem 0; }
+
+.hero { text-align: center; padding: 1.5rem 0 1rem; }
+.hero img { display: block; margin: 0 auto 1.5rem; }
+.lead { color: var(--dim); font-size: 1.15rem; max-width: 40rem; margin: 0 auto; }
+.status { display: inline-block; margin-top: 1.5rem; padding: .35rem .9rem; border: 1px solid var(--ember); border-radius: 999px; color: var(--ember); font-size: .95rem; }
+
+.features { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+.features li { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem 1.25rem; }
+.features h2 { margin: 0 0 .35rem; color: var(--ember); }
+.features p { color: var(--dim); margin: 0; }
+
+.honest { margin-top: 2.5rem; padding: 1rem 1.25rem; border-left: 3px solid var(--ember); background: var(--panel); border-radius: 0 12px 12px 0; }
+.honest h2 { margin-top: 0; }
+.honest ul { margin: 0; padding-left: 1.2rem; color: var(--dim); }
+
+.updated { color: var(--dim); }
+section > p { color: var(--ink); }
+
+details { border-bottom: 1px solid var(--line); padding: .9rem 0; }
+summary { cursor: pointer; font-weight: 600; }
+details p { color: var(--dim); }
+
+code { background: var(--panel); padding: .1rem .35rem; border-radius: 4px; }
+
+footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; color: var(--dim); font-size: .9rem; }
+.langs { display: flex; gap: 1rem; flex-wrap: wrap; }
+.langs a { color: var(--dim); }
+.langs a[aria-current=true] { color: var(--ink); }
