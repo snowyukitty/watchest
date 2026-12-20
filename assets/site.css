@@ -69,6 +69,23 @@ details p { color: var(--dim); }
 
 code { background: var(--panel); padding: .1rem .35rem; border-radius: 4px; }
 
+.cta { text-align: center; margin: 2rem 0 0; }
+.button { display: inline-block; padding: .65rem 1.4rem; border-radius: 999px; background: var(--ember); color: var(--bg); font-weight: 650; text-decoration: none; }
+.button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.page-install .lead { margin: 0; }
+.page-install .status { margin-top: 1rem; }
+.steps { list-style: none; counter-reset: step; padding: 0; margin: .75rem 0 0; display: grid; gap: .75rem; }
+.steps li { counter-increment: step; position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1.1rem .9rem 3.4rem; }
+.steps li::before { content: counter(step); position: absolute; left: 1rem; top: .9rem; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--ember); color: var(--bg); font-weight: 700; text-align: center; line-height: 1.6rem; }
+.steps h3 { margin: 0 0 .2rem; font-size: 1rem; }
+.steps p { margin: 0; color: var(--dim); }
+.browsers { margin: .75rem 0 0; display: grid; grid-template-columns: minmax(8rem, max-content) 1fr; gap: .6rem 1.25rem; }
+.browsers dt { font-weight: 600; }
+.browsers dd { margin: 0; color: var(--dim); }
+@media (max-width: 34rem) { .browsers { grid-template-columns: 1fr; } .browsers dd { margin-bottom: .4rem; } }
+.notes { padding-left: 1.2rem; color: var(--dim); }
+.notes b { color: var(--ink); }
+
 footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; color: var(--dim); font-size: .9rem; }
 .langs { display: flex; gap: 1rem; flex-wrap: wrap; }
 .langs a { color: var(--dim); }

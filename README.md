@@ -6,8 +6,9 @@
 the channel point bonus while you watch, reminds you when the channels you choose go live, and
 shows which watch streaks Twitch has actually confirmed.
 
-- Website: https://snowyukitty.github.io/watchest/
-- Privacy policy: https://snowyukitty.github.io/watchest/privacy.html
+- Website: https://watchest.pages.dev/ (mirror: https://snowyukitty.github.io/watchest/)
+- How to install: https://watchest.pages.dev/install
+- Privacy policy: https://watchest.pages.dev/privacy
 - Coming soon to the Chrome Web Store.
 
 ## Report a problem or ask a question
